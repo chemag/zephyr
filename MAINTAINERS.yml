@@ -7362,6 +7362,18 @@ West:
   labels:
     - "area: Storage"
 
+"West project: h264swdec":
+  status: maintained
+  maintainers:
+    - chemag
+  collaborators:
+    - ngphibang
+    - josuah
+  files:
+    - modules/h264swdec/
+  labels:
+    - "area: Multimedia Pipeline"
+
 "West project: hal_adi":
   status: maintained
   maintainers:
