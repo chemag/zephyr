@@ -7902,6 +7902,18 @@ West:
     - boot.with_mcumgr
     - bootloader.mcuboot
 
+"West project: minih264":
+  status: maintained
+  maintainers:
+    - chemag
+  collaborators:
+    - ngphibang
+    - josuah
+  files:
+    - modules/minih264/
+  labels:
+    - "area: Multimedia Pipeline"
+
 "West project: mipi-sys-t":
   status: odd fixes
   collaborators:
