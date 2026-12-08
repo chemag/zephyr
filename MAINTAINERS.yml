@@ -7911,6 +7911,7 @@ West:
     - josuah
   files:
     - modules/minih264/
+    - tests/modules/minih264/
   labels:
     - "area: Multimedia Pipeline"
 
