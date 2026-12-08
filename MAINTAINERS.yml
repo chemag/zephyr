@@ -7371,6 +7371,7 @@ West:
     - josuah
   files:
     - modules/h264swdec/
+    - tests/modules/h264swdec/
   labels:
     - "area: Multimedia Pipeline"
 
